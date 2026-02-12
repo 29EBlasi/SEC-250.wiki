@@ -1,3 +1,4 @@
-Welcome to the SEC-250 wiki!
+# Ellie's Tech Journal
+# Assignments
 
-Assignments
+* [[Web Security Lab]]
