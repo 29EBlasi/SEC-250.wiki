@@ -31,11 +31,15 @@ With reflected XSS, you can execute script through the URL.
 
 ### Stored XSS
 
+Stored XSS allows me to embed a script within a snippet on the website.
+
+
 <img width="260" height="71" alt="image" src="https://github.com/user-attachments/assets/ab2d6a3d-fe73-49af-8d2e-064b6a71bc12" />
 
 
 <img width="565" height="121" alt="image" src="https://github.com/user-attachments/assets/ce557f13-190f-4c2a-9037-f2163bca1698" />
 
+When the user hovers the mouse over the snippet title, it will execute my script.
 
 <img width="2555" height="559" alt="image" src="https://github.com/user-attachments/assets/318ec601-6a8d-4dd3-8b26-54a63e62b2e6" />
 
@@ -47,11 +51,13 @@ With reflected XSS, you can execute script through the URL.
 
 <img width="479" height="48" alt="image" src="https://github.com/user-attachments/assets/f1350a98-52bb-48c5-8a6a-b92ab3ee74af" />
 
+I've given my account admin privileges on Gruyere.
 
 ## Cross-Site Request Forgery (XSRF)
 
 ### XSRF Challenge
 
+Here, I load my script into the user icon, allowing it to delete the end user's snippets as soon as the image is loaded onto their webpage.
 
 <img width="716" height="43" alt="image" src="https://github.com/user-attachments/assets/e3e1d244-af0a-48c5-b6aa-e631d7665186" />
 
