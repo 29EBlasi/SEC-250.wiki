@@ -3,3 +3,4 @@
 
 * [[Web Security Lab]]
 * [[Backdoor Lab]]
+* [[Nmap Lab]]
